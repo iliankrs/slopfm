@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SlopFM</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="slopfm-window" aria-label="SlopFM Web Radio Player">
+    <header class="slopfm-titlebar">
+      <div class="slopfm-titlebar__left">
+        <button
+          type="button"
+          class="slopfm-burger"
+          id="menuBtn"
+          aria-label="Menü öffnen"
+          aria-expanded="false"
+          aria-controls="sideDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <h1 class="slopfm-title">SlopFM</h1>
+      </div>
+      <span class="slopfm-status" id="statusBadge">STANDBY</span>
+    </header>
+
+    <aside class="slopfm-drawer" id="sideDrawer" aria-label="SlopFM Menü" hidden>
+      <div class="slopfm-drawer__section">
+        <span class="slopfm-drawer__label">Ansicht</span>
+        <button type="button" class="slopfm-drawer__item" id="onlyFavsBtn">
+          ★ Nur Favoriten: AUS
+        </button>
+        <button type="button" class="slopfm-drawer__item" id="reloadStationsBtn">
+          ↻ Senderliste neu laden
+        </button>
+      </div>
+      <div class="slopfm-drawer__section">
+        <span class="slopfm-drawer__label">Tastaturkürzel</span>
+        <ul class="slopfm-drawer__shortcuts">
+          <li><strong>Space</strong> – Play / Stopp</li>
+          <li><strong>← / →</strong> – Sender wechseln</li>
+          <li><strong>M</strong> – Stumm / Ton</li>
+          <li><strong>/</strong> – Suche (<strong>Esc</strong> verlässt sie)</li>
+        </ul>
+      </div>
+      <div class="slopfm-drawer__section slopfm-drawer__countries">
+        <span class="slopfm-drawer__label">Land</span>
+        <select id="countryFilter" class="slopfm-drawer__select" aria-label="Europäisches Land auswählen">
+          <option value="all">Alle Länder</option>
+        </select>
+        <span id="countryStatus" class="slopfm-drawer__status">Standardliste geladen</span>
+      </div>
+    </aside>
+
+    <section class="slopfm-lcd" aria-live="polite">
+      <div class="slopfm-lcd__meta">
+        <span id="stationFreq">--.- FM</span>
+        <span id="stationGenre">READY</span>
+      </div>
+      <div class="slopfm-lcd__station" id="stationName">Kein Sender aktiv</div>
+      <div class="slopfm-lcd__hint" id="statusText">Wähle unten einen Stream aus.</div>
+      <canvas class="slopfm-visualizer" id="visualizer" width="580" height="42"></canvas>
+    </section>
+
+    <section class="slopfm-controls">
+      <button type="button" class="slopfm-btn" id="playBtn">Play</button>
+      <button type="button" class="slopfm-btn" id="stopBtn">Stopp</button>
+      <label class="slopfm-volume">
+        <span>Lautstärke</span>
+        <input type="range" id="volumeSlider" min="0" max="1" step="0.01" value="0.7" />
+      </label>
+    </section>
+
+    <section class="slopfm-search">
+      <input
+        type="search"
+        id="searchInput"
+        class="slopfm-search__input"
+        placeholder="Sender, Genre oder Frequenz suchen... (/)"
+        aria-label="Sender suchen"
+      />
+    </section>
+
+    <section class="slopfm-stations" id="stationList" aria-label="Senderliste"></section>
+
+    <footer class="slopfm-footer">
+      <span id="footerNowPlaying">Standby – kein Stream aktiv</span>
+      <span class="slopfm-footer__keys">Space: Play/Stopp · ←/→: Sender · M: Stumm · /: Suche</span>
+    </footer>
+
+    <audio id="radioAudio" preload="auto"></audio>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

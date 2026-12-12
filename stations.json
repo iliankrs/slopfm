@@ -1,0 +1,702 @@
+[
+  {
+    "id": "njoy",
+    "name": "N-JOY",
+    "freq": "94.2 FM",
+    "genre": "Pop / Charts",
+    "url": "https://icecast.ndr.de/ndr/njoy/live/mp3/128/stream.mp3"
+  },
+  {
+    "id": "1live",
+    "name": "1LIVE",
+    "freq": "106.7 FM",
+    "genre": "Pop / Indie",
+    "url": "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3"
+  },
+  {
+    "id": "groovesalad",
+    "name": "SomaFM Groove Salad",
+    "freq": "101.5 FM",
+    "genre": "Ambient / Chill",
+    "url": "https://ice1.somafm.com/groovesalad-128-mp3"
+  },
+  {
+    "id": "nightride",
+    "name": "Nightride FM",
+    "freq": "88.8 FM",
+    "genre": "Synthwave / Retro",
+    "url": "https://stream.nightride.fm/nightride.m4a"
+  },
+  {
+    "id": "mangoradio",
+    "name": "MANGORADIO",
+    "freq": "Online",
+    "genre": "Music / Variety",
+    "url": "https://mangoradio.stream.laut.fm/mangoradio"
+  },
+  {
+    "id": "90s90s-hits",
+    "name": "90s90s Hits",
+    "freq": "Online",
+    "genre": "90S / Hits",
+    "url": "http://streams.90s90s.de/pop/mp3-192/streams.90s90s.de/"
+  },
+  {
+    "id": "90s90s-hiphop-rap",
+    "name": "90s90s HipHop & Rap",
+    "freq": "Online",
+    "genre": "Hiphop / Rap",
+    "url": "http://streams.90s90s.de/hiphop/mp3-192/streams.90s90s.de/"
+  },
+  {
+    "id": "sunshine-live-die-90er",
+    "name": "Sunshine Live - Die 90er",
+    "freq": "Online",
+    "genre": "90S / Dance",
+    "url": "http://stream.sunshine-live.de/90er/mp3-192/stream.sunshine-live.de"
+  },
+  {
+    "id": "trancebase-fm-aac-hd-256k",
+    "name": "TranceBase.FM - AAC HD 256k",
+    "freq": "Online",
+    "genre": "Electronic / Techno",
+    "url": "http://listen.trancebase.fm/tunein-aac-hd-pls"
+  },
+  {
+    "id": "swr3",
+    "name": "SWR3",
+    "freq": "Online",
+    "genre": "News / Pop",
+    "url": "https://liveradio.swr.de/sw282p3/swr3/play.mp3"
+  },
+  {
+    "id": "sunshine-live-techno",
+    "name": "Sunshine Live - Techno",
+    "freq": "Online",
+    "genre": "Dance / Electronic",
+    "url": "http://stream.sunshine-live.de/techno/mp3-192/stream.sunshine-live.de/"
+  },
+  {
+    "id": "sunshine-live",
+    "name": "Sunshine Live",
+    "freq": "Online",
+    "genre": "Dance / Trance",
+    "url": "http://stream.sunshine-live.de/live/mp3-192/stream.sunshine-live.de/"
+  },
+  {
+    "id": "antenne-bayern-chillout",
+    "name": "Antenne Bayern - Chillout",
+    "freq": "Online",
+    "genre": "Chillout",
+    "url": "http://mp3channels.webradio.antenne.de/chillout"
+  },
+  {
+    "id": "90s90s-dance-hq",
+    "name": "90s90s Dance HQ",
+    "freq": "Online",
+    "genre": "90S",
+    "url": "http://streams.90s90s.de/eurodance/mp3-192/radiode/"
+  },
+  {
+    "id": "radio-eins",
+    "name": "Radio Eins",
+    "freq": "Online",
+    "genre": "Adult Contemporary / Alternative",
+    "url": "http://d111.rndfnk.com/ard/rbb/radioeins/live/mp3/128/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3NL7XbK3aeu3T7qt7Ftx4Aik00e&token=yoRU4eoujvAPJ27ivlFvWLw8rfc62zyDgqcsOyoh42Q&tvf=_ZMOmtda8BhkMTExLnJuZGZuay5jb20"
+  },
+  {
+    "id": "deutschlandfunk-dlf-mp3-128k",
+    "name": "Deutschlandfunk | DLF | MP3 128k",
+    "freq": "Online",
+    "genre": "Culture / Information",
+    "url": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web"
+  },
+  {
+    "id": "rock-antenne-classic-perlen",
+    "name": "ROCK ANTENNE Classic Perlen",
+    "freq": "Online",
+    "genre": "Rock Classics",
+    "url": "http://mp3channels.webradio.rockantenne.de/classic-perlen"
+  },
+  {
+    "id": "0-n-70s-on-radio",
+    "name": "- 0 N - 70s on Radio",
+    "freq": "Online",
+    "genre": "70Er / 70S",
+    "url": "https://0n-70s.radionetz.de/0n-70s.mp3"
+  },
+  {
+    "id": "best-of-rock-fm-alternative-rock",
+    "name": "Best Of Rock.FM Alternative Rock",
+    "freq": "Online",
+    "genre": "Alternative Metal / Alternative Rock",
+    "url": "https://bestofrockfm.stream.vip/altrock/mp3-256/bestofrock.fm/"
+  },
+  {
+    "id": "country-108",
+    "name": "Country 108",
+    "freq": "Online",
+    "genre": "Country",
+    "url": "http://tuner.country108.com/;"
+  },
+  {
+    "id": "80s80s-radio",
+    "name": "80s80s Radio",
+    "freq": "Online",
+    "genre": "80S / New Wave",
+    "url": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o1p1057%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1797001303"
+  },
+  {
+    "id": "wdr-2-rheinland",
+    "name": "WDR 2 Rheinland",
+    "freq": "Online",
+    "genre": "Music / News",
+    "url": "http://wdr-wdr2-rheinland.icecast.wdr.de/wdr/wdr2/rheinland/mp3/128/stream.mp3"
+  },
+  {
+    "id": "hit-radio-ffh",
+    "name": "Hit Radio FFH",
+    "freq": "Online",
+    "genre": "Pop / Top 40",
+    "url": "http://mp3.ffh.de/radioffh/hqlivestream.mp3"
+  },
+  {
+    "id": "antenne-bayern-classic-rock-live-mp3",
+    "name": "Antenne Bayern - Classic Rock Live (MP3)",
+    "freq": "Online",
+    "genre": "Classic Rock",
+    "url": "http://mp3channels.webradio.antenne.de/classic-rock-live"
+  },
+  {
+    "id": "mdr-aktuell",
+    "name": "MDR Aktuell",
+    "freq": "Online",
+    "genre": "Information / News",
+    "url": "http://mdr-284340-0.sslcast.mdr.de/mdr/284340/0/mp3/high/stream.mp3"
+  },
+  {
+    "id": "trance-by-rautemusik-rm-fm",
+    "name": "__TRANCE__ by rautemusik (rm.fm)",
+    "freq": "Online",
+    "genre": "Electro / Electro House",
+    "url": "https://trance-high.rautemusik.fm/?ref=radiobrowser"
+  },
+  {
+    "id": "0-n-90s-on-radio",
+    "name": "- 0 N - 90s on Radio",
+    "freq": "Online",
+    "genre": "90Er / 90S",
+    "url": "https://0n-90s.radionetz.de/0n-90s.mp3"
+  },
+  {
+    "id": "bayern-3",
+    "name": "Bayern 3",
+    "freq": "Online",
+    "genre": "Pop",
+    "url": "https://dispatcher.rndfnk.com/br/br3/live/mp3/mid"
+  },
+  {
+    "id": "radio-bob-bobs-alternative-rock",
+    "name": "RADIO BOB! BOBs Alternative Rock",
+    "freq": "Online",
+    "genre": "Alternative / Rock",
+    "url": "http://streams.radiobob.de/bob-alternative/mp3-192/streams.radiobob.de/"
+  },
+  {
+    "id": "0-n-smooth-jazz-on-radio",
+    "name": "- 0 N - Smooth Jazz on Radio",
+    "freq": "Online",
+    "genre": "Chillout / Easy Listening",
+    "url": "https://0n-smoothjazz.radionetz.de/0n-smoothjazz.aac"
+  },
+  {
+    "id": "radio-bob-classic-rock",
+    "name": "RADIO BOB! Classic Rock",
+    "freq": "Online",
+    "genre": "Rock",
+    "url": "http://streams.radiobob.de/bob-classicrock/mp3-192/streams.radiobob.de/"
+  },
+  {
+    "id": "0-n-chillout-on-radio",
+    "name": "- 0 N - Chillout on Radio",
+    "freq": "Online",
+    "genre": "Ambient / Chillout",
+    "url": "https://0n-chillout.radionetz.de/0n-chillout.aac"
+  },
+  {
+    "id": "ndr-info-hamburg",
+    "name": "NDR Info (Hamburg)",
+    "freq": "Online",
+    "genre": "Culture / Information",
+    "url": "http://icecast.ndr.de/ndr/ndrinfo/hamburg/mp3/128/stream.mp3"
+  },
+  {
+    "id": "ndr-2",
+    "name": "NDR 2",
+    "freq": "Online",
+    "genre": "Pop",
+    "url": "https://icecast.ndr.de/ndr/ndr2/niedersachsen/mp3/128/stream.mp3"
+  },
+  {
+    "id": "technobase-fm",
+    "name": "TechnoBase.FM",
+    "freq": "Online",
+    "genre": "Electronic",
+    "url": "https://listener3.mp3.tb-group.fm/tb.mp3"
+  },
+  {
+    "id": "104-6-rtl",
+    "name": "104.6 RTL",
+    "freq": "Online",
+    "genre": "Adult Contempary / Hits",
+    "url": "http://stream.104.6rtl.com/rtl-live/mp3-192/radio-browser.info/"
+  },
+  {
+    "id": "fluxfm",
+    "name": "FluxFM",
+    "freq": "Online",
+    "genre": "Alternative / Indie",
+    "url": "http://streams.fluxfm.de/live/mp3-320/audio/"
+  },
+  {
+    "id": "ndr-info-niedersachsen",
+    "name": "NDR Info (Niedersachsen)",
+    "freq": "Online",
+    "genre": "Cultural News / Culture",
+    "url": "http://icecast.ndr.de/ndr/ndrinfo/live/mp3/128/stream.mp3"
+  },
+  {
+    "id": "top-100-dj-charts-dj-remix-charts-radio-tiktok-charts-electronic-music-edm-house-deep-house-dance-music-techno-hypertechno-top40-latin-charts-reggaeton-urban-hiphop-club-party-radio-live-dj-sets",
+    "name": "# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS",
+    "freq": "Online",
+    "genre": "#90S / #Charts",
+    "url": "https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts"
+  },
+  {
+    "id": "fritz",
+    "name": "Fritz",
+    "freq": "Online",
+    "genre": "Ard / Public Radio",
+    "url": "http://dispatcher.rndfnk.com/rbb/fritz/live/mp3/mid"
+  },
+  {
+    "id": "klassik-radio-live",
+    "name": "Klassik Radio - Live",
+    "freq": "Online",
+    "genre": "Classical",
+    "url": "https://live.streams.klassikradio.de/klassikradio-deutschland/stream/mp3"
+  },
+  {
+    "id": "deutschlandfunk-kultur-dlf-mp3-128k",
+    "name": "Deutschlandfunk Kultur | DLF | MP3 128k",
+    "freq": "Online",
+    "genre": "Culture / Information",
+    "url": "https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3?aggregator=web"
+  },
+  {
+    "id": "wdr-1live-diggi",
+    "name": "WDR 1Live Diggi",
+    "freq": "Online",
+    "genre": "Pop",
+    "url": "http://wdr-1live-diggi.icecast.wdr.de/wdr/1live/diggi/mp3/128/stream.mp3"
+  },
+  {
+    "id": "wdr-2-rhein-und-ruhr",
+    "name": "WDR 2 Rhein und Ruhr",
+    "freq": "Online",
+    "genre": "Music / News",
+    "url": "http://wdr-wdr2-rheinruhr.icecast.wdr.de/wdr/wdr2/rheinruhr/mp3/128/stream.mp3"
+  },
+  {
+    "id": "radio-bollerwagen",
+    "name": "Radio Bollerwagen",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&listenerid=31363233323633323031-323030333a64653a343731363a3730313a623731343a346664383a313761363a39386165-3537373636-4d6f7a696c6c612f352e3020285831313b205562"
+  },
+  {
+    "id": "absolut-relax",
+    "name": "Absolut Relax",
+    "freq": "Online",
+    "genre": "Relax",
+    "url": "https://absolut-relax.live-sm.absolutradio.de/absolut-relax/stream/aacp?maxvbr=3"
+  },
+  {
+    "id": "wdr4",
+    "name": "WDR4",
+    "freq": "Online",
+    "genre": "Oldies",
+    "url": "https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3"
+  },
+  {
+    "id": "oldie-antenne",
+    "name": "OLDIE ANTENNE",
+    "freq": "Online",
+    "genre": "60'S / 70'S",
+    "url": "https://s1-webradio.oldie-antenne.de/oldie-antenne?aw_0_1st.playerid=OldieAntenneWebPlayer"
+  },
+  {
+    "id": "bayern-1-oberbayern",
+    "name": "Bayern 1 Oberbayern",
+    "freq": "Online",
+    "genre": "Oldies",
+    "url": "https://dispatcher.rndfnk.com/br/br1/obb/mp3/mid"
+  },
+  {
+    "id": "deejay-remixe-your-radio-for-finest-house-edm-electro-dance-mashup-hypertechno-techno-bootleg-charts-top40-chillout-lounge-hiphop-urban-latin-party-dj-remixes",
+    "name": "_DEEJAY REMIXE_ Your Radio for finest House, EDM, Electro, Dance, Mashup, Hypertechno, Techno, Bootleg, Charts, Top40, Chillout, Lounge, HipHop, Urban & Latin Party DJ Remixes!",
+    "freq": "Online",
+    "genre": "#Mashup / Bass",
+    "url": "https://breakz-high.rautemusik.fm/?ref=radiobrowser-deejay-remixes-radio"
+  },
+  {
+    "id": "rmf-fm",
+    "name": "RMF FM",
+    "freq": "Online",
+    "genre": "Pop",
+    "url": "http://195.150.20.9/RMFFM48"
+  },
+  {
+    "id": "polskie-radio-24",
+    "name": "Polskie Radio 24",
+    "freq": "Online",
+    "genre": "Information / Polskieradio",
+    "url": "http://stream3.polskieradio.pl:8080/;.mp3"
+  },
+  {
+    "id": "rmf-classic",
+    "name": "RMF Classic",
+    "freq": "Online",
+    "genre": "Classical",
+    "url": "http://31.192.216.8/RMFCLASSIC48"
+  },
+  {
+    "id": "radioparty-pl-dj-mixes-party",
+    "name": "Radioparty.pl Dj Mixes Party",
+    "freq": "Online",
+    "genre": "Mixes",
+    "url": "http://djmixes.radioparty.pl:8035/"
+  },
+  {
+    "id": "rmf-polskie-przeboje",
+    "name": "RMF Polskie przeboje",
+    "freq": "Online",
+    "genre": "Polish Pop Music",
+    "url": "http://195.150.20.8/PPRZEBOJE"
+  },
+  {
+    "id": "rmf-90s",
+    "name": "RMF 90s",
+    "freq": "Online",
+    "genre": "90S",
+    "url": "http://31.192.216.7/90S"
+  },
+  {
+    "id": "radio-357",
+    "name": "Radio 357",
+    "freq": "Online",
+    "genre": "Adult Contemporary",
+    "url": "https://n-11-21.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0"
+  },
+  {
+    "id": "rmf-dance",
+    "name": "RMF Dance",
+    "freq": "Online",
+    "genre": "Dance",
+    "url": "http://31.192.216.10/DANCE"
+  },
+  {
+    "id": "radio-zet",
+    "name": "Radio ZET",
+    "freq": "Online",
+    "genre": "Misc",
+    "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/audio.livx?audio=5"
+  },
+  {
+    "id": "polskie-radio-czworka-program-4-aac",
+    "name": "Polskie Radio - Czwórka (Program 4) (AAC+)",
+    "freq": "Online",
+    "genre": "Alternative",
+    "url": "http://stream3.polskieradio.pl:8956/;"
+  },
+  {
+    "id": "vox-fm",
+    "name": "VOX FM",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "http://ic2.smcdn.pl/3990-1.aac"
+  },
+  {
+    "id": "rmf-80s-disco",
+    "name": "RMF 80s Disco",
+    "freq": "Online",
+    "genre": "Disco",
+    "url": "http://195.150.20.9/80SDISCO"
+  },
+  {
+    "id": "radio-wnet",
+    "name": "Radio Wnet",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "http://audio.radiownet.pl:8000/stream"
+  },
+  {
+    "id": "polskie-radio-czworka",
+    "name": "Polskie Radio - Czwórka",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "http://stream3.polskieradio.pl:8906/;stream"
+  },
+  {
+    "id": "antyradio",
+    "name": "Antyradio",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "https://n-4-4.dcs.redcdn.pl/sc/o2/Eurozet/live/antyradio.livx"
+  },
+  {
+    "id": "rmf-80s",
+    "name": "RMF 80s",
+    "freq": "Online",
+    "genre": "80S",
+    "url": "http://195.150.20.9/80S"
+  },
+  {
+    "id": "radioparty-pl-house-party",
+    "name": "Radioparty.pl House Party",
+    "freq": "Online",
+    "genre": "House",
+    "url": "http://house.radioparty.pl:8010/"
+  },
+  {
+    "id": "radio-maryja",
+    "name": "Radio Maryja",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "http://198.50.238.178:5946/stream"
+  },
+  {
+    "id": "radioparty-pl-energy2000",
+    "name": "Radioparty.pl Energy2000",
+    "freq": "Online",
+    "genre": "Party",
+    "url": "http://energy2000.radioparty.pl:8005/"
+  },
+  {
+    "id": "radio-rmf24-pl",
+    "name": "Radio RMF24.pl",
+    "freq": "Online",
+    "genre": "Classic Rock / Information",
+    "url": "https://rs202-krk-cyfronet.rmfstream.pl/RMF24?aw_0_req.gdpr=false&aw_0_req.userConsentV2=&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true"
+  },
+  {
+    "id": "rmf24",
+    "name": "RMF24",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "http://rmfstream1.interia.pl/rmf_24"
+  },
+  {
+    "id": "radio-plus",
+    "name": "Radio Plus",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02"
+  },
+  {
+    "id": "radioparty-pl-vocal-trance",
+    "name": "Radioparty.pl Vocal Trance",
+    "freq": "Online",
+    "genre": "Party / Vocal Trance",
+    "url": "http://s2.radioparty.pl:8025/vocaltrance"
+  },
+  {
+    "id": "rmf-hip-hop",
+    "name": "RMF Hip Hop",
+    "freq": "Online",
+    "genre": "Hiphop",
+    "url": "http://195.150.20.8/HIPHOP"
+  },
+  {
+    "id": "radioparty-pl-energy-2000-aac",
+    "name": "Radioparty.pl Energy 2000 AAC+",
+    "freq": "Online",
+    "genre": "Dance / Dj Mixes",
+    "url": "http://s2.radioparty.pl:8040/energy2000"
+  },
+  {
+    "id": "radioparty-pl",
+    "name": "Radioparty.pl",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "http://s7.radioparty.pl:8000/"
+  },
+  {
+    "id": "minimal-mix-radio",
+    "name": "Minimal Mix Radio",
+    "freq": "Online",
+    "genre": "Dub / Electro",
+    "url": "http://orion.shoutca.st:8750/"
+  },
+  {
+    "id": "radio-krakow",
+    "name": "Radio Krakow",
+    "freq": "Online",
+    "genre": "Local News",
+    "url": "http://stream3.nadaje.com:9116/radiokrakow"
+  },
+  {
+    "id": "radio-eska-krakow",
+    "name": "Radio Eska Kraków",
+    "freq": "Online",
+    "genre": "Pop Dance",
+    "url": "http://ic1.smcdn.pl/2070-1.mp3"
+  },
+  {
+    "id": "eska-goraca-100",
+    "name": "ESKA GORĄCA 100",
+    "freq": "Online",
+    "genre": "Trance",
+    "url": "http://ic1.smcdn.pl/6120-1.mp3"
+  },
+  {
+    "id": "smoothjazz-com-pl",
+    "name": "SmoothJazz.com.pl",
+    "freq": "Online",
+    "genre": "Smooth Jazz",
+    "url": "https://bcast.vigormultimedia.com:48888/sjcompl320mp3"
+  },
+  {
+    "id": "polskie-radio-katowice",
+    "name": "Polskie Radio Katowice",
+    "freq": "Online",
+    "genre": "Polskieradio / Public Radio",
+    "url": "http://stream4.nadaje.com:9212/radiokatowice"
+  },
+  {
+    "id": "radio-z-ote-przeboje",
+    "name": "radio złote przeboje",
+    "freq": "Online",
+    "genre": "Pop",
+    "url": "http://radiostream.pl/tuba8928-1.mp3"
+  },
+  {
+    "id": "radio-park-fm",
+    "name": "Radio Park FM",
+    "freq": "Online",
+    "genre": "Pop",
+    "url": "http://sluchaj.radiopark.com.pl:8048/"
+  },
+  {
+    "id": "radio-rmf-fm",
+    "name": "Radio RMF FM",
+    "freq": "Online",
+    "genre": "Classical",
+    "url": "https://rs202-krk.rmfstream.pl/rmf_fm"
+  },
+  {
+    "id": "radio-party-kana-g-owny",
+    "name": "Radio Party - Kanał Główny",
+    "freq": "Online",
+    "genre": "Electronic / Party",
+    "url": "https://s2.radioparty.pl:8015/stream?nocache=4171"
+  },
+  {
+    "id": "357",
+    "name": "357",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "https://n-11-26.dcs.redcdn.pl/sc/o2/radio357/live/radio357_pr.livx?preroll=0"
+  },
+  {
+    "id": "polskie-radio-program-2",
+    "name": "Polskie Radio Program 2",
+    "freq": "Online",
+    "genre": "Polskieradio / Public Radio",
+    "url": "http://stream3.polskieradio.pl:8952/;.mp3"
+  },
+  {
+    "id": "anty-radio",
+    "name": "Anty Radio",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "https://an.cdn.eurozet.pl/ant-web.mp3?t=1713710188361"
+  },
+  {
+    "id": "radio-pogoda-poznan",
+    "name": "Radio Pogoda Poznań",
+    "freq": "Online",
+    "genre": "Local News / Oldies",
+    "url": "http://stream30.radiostream.pl/tuba138-1.mp3"
+  },
+  {
+    "id": "eska-do-pracy",
+    "name": "ESKA - Do Pracy",
+    "freq": "Online",
+    "genre": "Dance / Pop",
+    "url": "https://waw.ic.smcdn.pl/6140-1.mp3"
+  },
+  {
+    "id": "polskie-radio-jedynka-aac",
+    "name": "Polskie Radio Jedynka AAC",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "http://stream3.polskieradio.pl:8950/;.mp3"
+  },
+  {
+    "id": "radio-republika",
+    "name": "Radio Republika",
+    "freq": "Online",
+    "genre": "News / News Talk",
+    "url": "https://ssl-1.radiotvrepublika.pl:12698/stream"
+  },
+  {
+    "id": "eska-goraca-20",
+    "name": "ESKA - Gorąca 20",
+    "freq": "Online",
+    "genre": "Dance / Pop",
+    "url": "https://waw.ic.smcdn.pl/6130-1.mp3"
+  },
+  {
+    "id": "z-ote-przeboje-poznan",
+    "name": "Złote Przeboje Poznań",
+    "freq": "Online",
+    "genre": "Adult Contemporary / Oldies",
+    "url": "http://radiostream.pl/tuba8926-1.mp3"
+  },
+  {
+    "id": "radio-italo4you-256kbps",
+    "name": "Radio Italo4you 256kbps",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "http://s0.radiohost.pl:8018/stream"
+  },
+  {
+    "id": "radio-dwojka-aac",
+    "name": "Radio Dwójka (AAC)",
+    "freq": "Online",
+    "genre": "Polskieradio",
+    "url": "http://mp3.polskieradio.pl:8952/"
+  },
+  {
+    "id": "radio-z-ote-przeboje-wroc-aw",
+    "name": "Radio Złote Przeboje Wrocław",
+    "freq": "Online",
+    "genre": "Classic Hits / Classic Rock",
+    "url": "https://radiostream.pl/tuba9-1.mp3"
+  },
+  {
+    "id": "radio-eska-warszawa",
+    "name": "Radio Eska Warszawa",
+    "freq": "Online",
+    "genre": "Pop / Radio",
+    "url": "https://waw.ic.smcdn.pl/2380-1.mp3"
+  },
+  {
+    "id": "eska-summer-city",
+    "name": "ESKA - Summer City",
+    "freq": "Online",
+    "genre": "Dance / Pop",
+    "url": "https://waw.ic.smcdn.pl/6120-1.mp3"
+  }
+]
