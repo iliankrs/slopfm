@@ -411,3 +411,39 @@ body {
 .slopfm-footer__keys {
   opacity: 0.85;
 }
+
+:root {
+  --base00: #0a4b85;
+  --base01: #1363a6;
+  --base02: #1e7bc4;
+  --base03: #4aa3e0;
+  --base04: #8fd3f8;
+  --base05: #072c4d;
+  --base06: #2b5d87;
+  --base07: #ffffff;
+  --base08: #d9383a;
+  --base09: #eb8c28;
+  --base0A: #f2cf3d;
+  --base0B: #39a819;
+  --base0C: #29b6e6;
+  --base0D: #1d7ed6;
+  --base0E: #5856d6;
+  --base0F: #0e477a;
+}
+
+.slop-back-link {
+  margin-left: 8px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--base0D);
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--base05);
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.slop-back-link:focus-visible {
+  outline: 3px solid var(--base0C);
+  outline-offset: 2px;
+}

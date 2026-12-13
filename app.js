@@ -245,6 +245,8 @@ async function selectAndPlay(station) {
   statusBadgeEl.textContent = "BUFFER";
   updateFooter();
 
+  initVisualizer();
+
   audio.pause();
   audio.removeAttribute("src");
   audio.load();
@@ -291,11 +293,17 @@ function switchStation(step) {
 async function loadStations() {
   try {
     const response = await fetch("stations.json", { cache: "no-store" });
-    stations = await response.json();
-    stations = stations.map((station) => ({ ...station, country: station.country || inferCountry(station) }));
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const loadedStations = await response.json();
+    if (!Array.isArray(loadedStations) || loadedStations.length === 0) throw new Error("Leere Senderliste");
+    stations = loadedStations.map((station) => ({ ...station, country: station.country || inferCountry(station) }));
+    countryStatus.textContent = `${stations.length} Sender in der lokalen Liste`;
     renderStations();
   } catch (err) {
-    statusTextEl.textContent = "stations.json konnte nicht geladen werden (Webserver nötig).";
+    stations = FALLBACK_STATIONS.map((station) => ({ ...station }));
+    countryStatus.textContent = "Lokale Fallback-Senderliste geladen";
+    statusTextEl.textContent = "Senderliste nicht erreichbar – Fallback-Sender werden verwendet.";
+    renderStations();
   }
 }
 
@@ -470,6 +478,13 @@ const EUROPEAN_COUNTRIES = [
   ["Spain", "Spanien"], ["Sweden", "Schweden"], ["Switzerland", "Schweiz"],
   ["Türkiye", "Türkei"], ["Ukraine", "Ukraine"],
   ["The United Kingdom Of Great Britain And Northern Ireland", "Vereinigtes Königreich"]
+];
+
+const FALLBACK_STATIONS = [
+  { id: "njoy", name: "N-JOY", freq: "94.2 FM", genre: "Pop / Charts", url: "https://icecast.ndr.de/ndr/njoy/live/mp3/128/stream.mp3", country: "Germany" },
+  { id: "1live", name: "1LIVE", freq: "106.7 FM", genre: "Pop / Indie", url: "https://wdr-1live-live.icecastssl.wdr.de/wdr/1live/live/mp3/128/stream.mp3", country: "Germany" },
+  { id: "groovesalad", name: "SomaFM Groove Salad", freq: "101.5 FM", genre: "Ambient / Chill", url: "https://ice1.somafm.com/groovesalad-128-mp3", country: "International" },
+  { id: "deutschlandfunk", name: "Deutschlandfunk", freq: "Online", genre: "Information / Kultur", url: "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web", country: "Germany" }
 ];
 
 updateOnlyFavsButton();
